@@ -1,21 +1,15 @@
 <script setup>
-import { ref, computed } from "vue";
-const people = ref([
-  { name: 'Jan', age: 12 },
-   { name: 'Piet', age: 20 }
-])
+import { ref } from 'vue';
+import ChildComponent from './components/ChildComponent.vue';
 
-const newName = ref()
-const newAge = ref()
-
-function addPerson(){
-
-}
+const message = ref('Welkom in Vue 3!');
 </script>
 
 <template>
-  <form></form>
-<input v-model.number="newAge">
-<input v-model="newName">
-<button>toevoegen</button>
+  <div>
+    <h1>Oudercomponent</h1>
+    <p>Bericht in ouder: {{ message }}</p>
+
+    <ChildComponent v-model:message="message" />
+  </div>
 </template>
