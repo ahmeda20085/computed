@@ -1,13 +1,22 @@
 <script setup>
-const message = defineModel('message');
+const NUMBER_OF_DICE = 8;
 </script>
 
+
 <template>
-  <div>
-    <h2>Kindcomponent</h2>
-    <label>Pas het bericht aan:</label>
-    <input type="text" v-model="message" />
-    <p>Huidig bericht: {{ message }}</p>
-  </div>
+  <button @click="rollDice">Gooi!</button>
+  <table>
+    <thead>
+      <tr>
+        <th>Getal</th>
+        <th>Aantal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr v-for="(aantal, getal) in count" :key="getal">
+        <td>{{ getal }}</td>
+        <td>{{ aantal }}</td>
+      </tr>
+    </tbody>
+  </table>
 </template>
-          
