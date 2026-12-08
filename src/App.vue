@@ -1,10 +1,10 @@
 <script setup>
 import { ref } from "vue";
-import DiceRoller from "./DiceRoller.vue";
+import dobbledsteen from "./HelloWorld.vue";
 </script>
 
 <template>
   <h1>JavaScript dobbelstenen</h1>
-  <DiceRoller v-model="count" />
+  <Dobblesteen v-model="count" />
   <p>Totaal aantal 6'en: {{ count[6] }}</p>
 </template>
